@@ -30,3 +30,48 @@ If you already know some details, try using google's advance search in images se
 ‎‎ ‎ ‎ you are just a [google search](https://www.google.com/search?q=remove+exif+data) from finding other options.
 
 •[FotoForensics](https://fotoforensics.com/) provides tools and training for digital picture analysis.  
+
+         
+## ▶ Image Enhancement Before Analysis
+Sometimes an image appears too dark, blurry, or low in contrast to
+immediately reveal useful information.
+
+Before giving up, try basic image adjustments using any photo editor:
+
+  - Increase brightness or exposure
+  - Adjust contrast
+  - Reduce saturation (to emphasize text or shapes)
+  - Increase sharpness (carefully)
+  - Zoom into different regions of the image
+
+These adjustments may reveal subtle details such as:
+  \- Vehicle registration plates       
+  \- Store names or signboards        
+  \- Building numbers    
+  \- Road signs     
+  \- Logos or brand names      
+  \- Reflections in windows or mirrors      
+  \- Clothing text     
+  \- Landmarks or other contextual clues     
+
+Image enhancement does not create new information—it only helps make
+existing details easier to observe.
+
+## 📹 Video Verification  
+
+- **[InVID-WeVerify Verification Plugin](https://weverify.eu/verification-plugin/)**
+
+  One of the most powerful browser extensions for video and image verification.
+
+  Main Features:
+  - Extract keyframes from videos for reverse image searching
+  - Perform reverse searches on multiple search engines
+  - Read image and video metadata
+  - Apply basic forensic filters to detect possible image manipulation
+  - Analyze contextual information from supported social media platforms
+  - Useful for verifying viral videos, identifying original uploads, and fact-checking content
+
+  ### Observation:    
+  Instead of reverse searching an entire video, first extract its keyframes.
+  A single frame often contains unique landmarks, signs, vehicles, or buildings
+  that produce much better reverse image search results than the full video.
