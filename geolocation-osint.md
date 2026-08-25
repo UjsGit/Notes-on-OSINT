@@ -84,12 +84,11 @@ Some images, when taken with location enabled, may contain metadata (as discusse
   daylight duration, sun altitude, azimuth, and estimated
   shadow length.
 
-  📝 **Observation:**
-
-  A shadow rarely identifies a location by itself. However, when
-  combined with a known or estimated date/time, shadow direction,
-  road orientation, and other geographical clues, it can become
-  a useful verification method.
+> **💡 Observation:**               
+  > A shadow rarely identifies a location by itself. However, when
+  >combined with a known or estimated date/time, shadow direction,
+  >road orientation, and other geographical clues, it can become
+  >a useful verification method.
 
 ### ▶ AI-Assisted Geolocation:        
 ```AI-assisted geolocation uses machine learning models to predict the likely location of an image based on visual patterns such as architecture, terrain, vegetation, and infrastructure.```
