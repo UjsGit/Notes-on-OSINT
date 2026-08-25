@@ -173,6 +173,32 @@ Reddit comment and post history can reveal:
 - Professional background
 - Political or ideological patterns
 - [Map of Reddit](https://anvaka.github.io/map-of-reddit/?x=14077.5&y=17622.5&z=42482.614280384056&v=3) visualise subreddits
+
+
+### ▶ Reddit History
+
+Reddit can be particularly useful for long-term activity analysis
+because users may have years of posts and comments across different
+communities.
+
+- **[Rosint](https://rosint.dev/)**
+
+  A Reddit OSINT tool that allows you to search a username across
+  publicly available Reddit archives.
+
+  It can retrieve:
+  - Deleted posts and comments that are present in the archives
+  - Removed comments
+  - Historical activity
+  - Content from accounts whose current Reddit profile is no longer available
+
+  Simply enter the Reddit username to search the available archives.
+
+> **💡 Observation:**  
+> Reddit usernames can be much more valuable when analyzed through
+> their posting and commenting history rather than treated as just
+> an account identifier. Older activity can provide additional
+> context and useful pivots for further investigation.
  
 
 Older posts often contain more personal disclosures.
