@@ -69,9 +69,11 @@ existing details easier to observe.
   - Read image and video metadata
   - Apply basic forensic filters to detect possible image manipulation
   - Analyze contextual information from supported social media platforms
-  - Useful for verifying viral videos, identifying original uploads, and fact-checking content
+  - Useful for verifying viral videos, identifying original uploads, and fact-checking content           
 
-  ### Observation:    
-  Instead of reverse searching an entire video, first extract its keyframes.
-  A single frame often contains unique landmarks, signs, vehicles, or buildings
-  that produce much better reverse image search results than the full video.
+
+                              
+> **💡 Observation:**              
+  >Instead of reverse searching an entire video, first extract its keyframes.
+  >A single frame often contains unique landmarks, signs, vehicles, or buildings
+  >that produce much better reverse image search results than the full video.
