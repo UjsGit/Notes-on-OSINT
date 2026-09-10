@@ -97,6 +97,21 @@ If the video is hosted on YouTube:
 5. The resulting YouTube page may reveal the channel/uploader and other
    publicly available information about the video.
 
+**Example:** Video ID extracted from an embedded advertisement and used
+to identify the associated YouTube channel.
+   
+<p>
+  <img src="https://github.com/user-attachments/assets/4bd3c794-39bf-40a5-a820-5afd32d86522"
+       alt="Example 1"
+       height="180">
+
+  <img src="https://github.com/user-attachments/assets/b87424d9-b815-4fa0-95f5-266bbe423708"
+       alt="Example 2"
+       height="180">
+</p>
+
+
+
 > **💡 Observation:**                          
   >This can be useful when investigating suspicious advertisements,
   >promotional videos, reposted content, or trying to trace a video back
