@@ -77,3 +77,27 @@ existing details easier to observe.
   >Instead of reverse searching an entire video, first extract its keyframes.
   >A single frame often contains unique landmarks, signs, vehicles, or buildings
   >that produce much better reverse image search results than the full video.
+
+
+### • Finding the YouTube Channel from a Video ID
+
+Sometimes a video is encountered through an advertisement, embedded player,
+shared link, or another page where the uploader/channel is not immediately
+obvious.
+
+If the video is hosted on YouTube:
+
+1. Open the video or embedded player.
+2. Look for the YouTube **video ID** in the URL or share link.
+3. The video ID is the value after `v=` in a standard YouTube URL.
+4. Open it using:
+
+   `https://www.youtube.com/watch?v=VIDEO_ID`
+
+5. The resulting YouTube page may reveal the channel/uploader and other
+   publicly available information about the video.
+
+> **💡 Observation:**                          
+  >This can be useful when investigating suspicious advertisements,
+  >promotional videos, reposted content, or trying to trace a video back
+  >to its original uploader.
