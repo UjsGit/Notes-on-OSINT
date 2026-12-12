@@ -155,16 +155,6 @@ be considered to avoid incorrect attribution:
   Like:  Instagram has a feature "About Account", which one can find on clicking 3 dots on Profile page,    
         it gives when the account was created and how many times Username was changed.
 
-    
+### Supporting search resource
 
-
-
-
-
-
-
-
-
-
-
-
+- [UserSearch.com](https://usersearch.com/) - Username, email and phone research with integrated premium data; some username searches are free, while full access requires an account and premium data is paid. Corroborate possible matches with independent sources.
