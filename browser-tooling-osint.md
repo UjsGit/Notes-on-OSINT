@@ -54,6 +54,9 @@ You can inspect information such as:
 
 [Firefox Page Info](https://support.mozilla.org/en-US/kb/firefox-page-info-window)
 
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/88390050-7954-4d95-9d62-be2794430e36" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/b4473f30-72e7-49d4-9585-0860e9d1e8bd" />
+
 ---
 
 ## ▶ Taking Screenshots of Specific Webpage Elements
@@ -77,6 +80,10 @@ Useful for capturing:
 - Specific sections of a webpage
 
 [Chrome DevTools](https://developer.chrome.com/docs/devtools/dom)
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/7936025e-e60d-4898-ad44-c752ededc934" />
+
+<img height="300" alt="Screen Shot 2026-12-21 at 23 17 12" src="https://github.com/user-attachments/assets/9b7c7baa-62a6-48b1-8f34-73f10dcdb2b7" />
 
 ---
 
@@ -102,6 +109,9 @@ and highlight it.
 The highlighted link may stop working if the webpage content changes.
 
 [Read more](https://support.google.com/chrome/answer/10256233)
+
+<img height="340" alt="image" src="https://github.com/user-attachments/assets/927d5fbe-627b-4e77-b3e7-e6dea9c77155" />
+
 
 ---
 
@@ -135,6 +145,9 @@ Useful for extracting:
 
 Always manually verify OCR results, especially characters like
 `0`, `O`, `1`, `I` and `l`.
+
+<img height="340" alt="image" src="https://github.com/user-attachments/assets/313d67a3-8dce-4cae-9413-2b6a59f9d54b" />
+
 
 ---
 
