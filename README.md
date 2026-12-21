@@ -21,38 +21,45 @@ the main Advantage is Anonymity and also the images used by this method don't co
 
 
 ## 📂 Table of Contents  
-1. **[username-osint](username-osint.md)**
+
+1. **[Browser Tooling for OSINT](browser-tooling-osint.md)**
+
+   
+   Lesser-known browser features, developer tools, useful extensions,
+   research shortcuts, content preservation and practical observations.
+
+3. **[username-osint](username-osint.md)**
    
     Cross-platform username discovery, reuse patterns, variations,
    and correlation pitfalls.
    
-2. **[email-osint](email-osint.md)**
+4. **[email-osint](email-osint.md)**
    
    Email-based investigation techniques, exposure analysis,
    deliverability checks, and search-based discovery.
    
-3. **[images-osint](images.md)**
+5. **[images-osint](images.md)**
    
    Reverse image search, metadata analysis, AI-generated image
    detection, and visual verification techniques.
 
-4. **[geolocation-osint](geolocation-osint.md)**
+6. **[geolocation-osint](geolocation-osint.md)**
    
     Location identification using satellite imagery, Street View,
     terrain comparison, and spatial reasoning.
    
-5. **[transportation-osint](Transportation-osint.md)**
+7. **[transportation-osint](Transportation-osint.md)**
     
     Publicly available movement data, transport-based OSINT,
     and domain-specific investigative resources.
 
     
-6. **[socialmedia-osint](socialmedia-osint.md)**
+8. **[socialmedia-osint](socialmedia-osint.md)**
     
     Profile structure analysis, behavioral patterns, interaction
     mapping, cross-platform linking, and historical content retrieval.
 
-7. **[Google Dorking](Google-Dorking.md)**
+9. **[Google Dorking](Google-Dorking.md)**
     
     Advanced search operator usage for refining queries and
     discovering indexed information efficiently.
