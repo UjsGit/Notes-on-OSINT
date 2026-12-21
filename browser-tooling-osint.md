@@ -234,9 +234,3 @@ Shortcuts may vary depending on the browser and operating system.
 
 ---
 
-## 🔗 Related Topics
-
-- [Google Dorking](Google-Dorking.md)
-- [Image & Video OSINT](images.md)
-- [Geolocation OSINT](geolocation-osint.md)
-- [Social Media OSINT](socialmedia-osint.md)
