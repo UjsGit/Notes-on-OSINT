@@ -64,6 +64,12 @@ the main Advantage is Anonymity and also the images used by this method don't co
     Advanced search operator usage for refining queries and
     discovering indexed information efficiently.
 
+10. **[Website & Domain OSINT](website-osint.md)**
+
+    Website authenticity verification, domain registration history,
+    historical website analysis, content correlation and techniques
+    for independently verifying online claims.
+
 ---
 
 ### 🧠 Core Philosophy
